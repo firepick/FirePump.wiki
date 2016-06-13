@@ -36,7 +36,9 @@ over the H20 gears, which might otherwise catch and trap hair, clothing or finge
 * M3x20mm screw (3)
 * M3 nut (6)
 * [[FLYN17-5]]
-* [X60N17 stepper mount](https://github.com/firepick/FirePaste/blob/master/STL/X60N17.stl).
+* [X60N17 stepper mount](https://github.com/firepick/FirePump/blob/master/STL/X60N17.stl).
+* [GH17 pinion gear](https://github.com/firepick/FireGear/blob/master/STL/GH17.stl).
+* [GHI32 internal herringbone load gear](https://github.com/firepick/FireGear/blob/master/STL/GHI32M8.stl).
 
 
 ### Lubrication
