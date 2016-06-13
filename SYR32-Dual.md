@@ -35,11 +35,13 @@ over the H20 gears, which might otherwise catch and trap hair, clothing or finge
 * M3x6mm screw (4)
 * M3x20mm screw (3)
 * M3 nut (6)
-* [[FLYN17-5]]
-* [X60N17 stepper mount](https://github.com/firepick/FirePump/blob/master/STL/X60N17.stl).
-* [GH17 pinion gear](https://github.com/firepick/FireGear/blob/master/H20/STL/GH17.stl).
+* [FLYN17-5 flywheel](https://github.com/firepick/FireGear/wiki/FLYN17-5)
+* [X60N17 stepper mount](https://github.com/firepick/FirePump/blob/master/STL/X60N17.stl)
+* [GH17 pinion gear](https://github.com/firepick/FireGear/blob/master/H20/STL/GH17.stl)
 * [GHI32 internal herringbone load gear](https://github.com/firepick/FireGear/blob/master/H20/STL/GHI32M8.stl)
-
+* [SYR32P syringe plunger clamp half] (https://github.com/firepick/FirePump/blob/master/STL/SYR32P.stl) (2)
+* [SYR32B](https://github.com/firepick/FirePump/blob/master/STL/SYR32B.stl)
+* [SYR32T](https://github.com/firepick/FirePump/blob/master/STL/SYR32T.stl)
 
 ### Lubrication
 Lubrication affects pump performance noticeable:
