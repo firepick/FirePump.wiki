@@ -4,9 +4,10 @@
 ### Function
 A [double shaft Nema 17 stepper](http://www.robotdigg.com/product/207/Double+shaft+nema17+stepper+motor)
 with a [FLYN17-5 flywheel](https://github.com/firepick/FirePump/blob/master/STL/FLYN17-5.stl)
-turns a [H20 GH19](https://github.com/firepick/FireGear/blob/master/H20/STL/GH19.stl) pinion
-that drives a [H20 GH23M8](https://github.com/firepick/FireGear/blob/master/H20/STL/GH23M8.stl) gear
-at a 19:23 gear ratio. The GH23M8 gear transfers stepper power to an M8 screw that engages an M8
+turns a [H20 GH17](https://github.com/firepick/FireGear/blob/master/H20/STL/GH17.stl) pinion
+that drives a [H20 GHI32M8](https://github.com/firepick/FireGear/blob/master/H20/STL/GHI32M8.stl) internal
+herringbone gear
+at a 17:32 gear ratio. The GHI32M8 gear transfers stepper power to an M8 screw that engages an M8
 square nut embedded into a syringe plunger drive clamp made out of two 
 [SYR32P syringe plunger clamp half] (https://github.com/firepick/FirePump/blob/master/STL/SYR32P.stl) parts.
 
@@ -19,10 +20,31 @@ For operator protection, you should also mount the
 [X80CVR gear cover](https://github.com/firepick/FirePump/blob/master/STL/X80CVR.stl)
 over the H20 gears, which might otherwise catch and trap hair, clothing or fingers, etc.
 
+### Requires
+
+* 20x60x400mm extrusion with 6mm slots 
+* NEMA17 dual-shaft stepper motor 1.5A (1)
+* M8x140mm fully threaded bolt (1)
+* M8 square nut (1)
+* M8 nut (2)
+* M5x10mm screw (6)
+* M5x12mm screw (2)
+* M5x16mm screw (2)
+* M5 extrusion nuts (10)
+* M3 set screw (3)
+* M3x6mm screw (4)
+* M3x20mm screw (3)
+* M3 nut (6)
+* [[FLYN17-5]]
+* [X60N17 stepper mount](https://github.com/firepick/FirePaste/blob/master/STL/X60N17.stl).
+
+
 ### Lubrication
-The gears can be lubricated with mineral or vegetable oil. The syringes are typically single-use
-disposable, which normally require no lubrication. However, it is possible to lubricate them
-with non-petroleum lubricants (e.g., olive oil) for use with compatible gases (e.g. air).
+Lubrication affects pump performance noticeable:
+
+* **M8 Screw** apply grease
+* **Syringe** since syringes are typically single-use disposable, they will degrade rapidly and become unusably sticky
+* **Gears** the gears run fine without lubrication
 
 ### Control and Power
 Many options exist for control and power. Here's an example of a working combination:
