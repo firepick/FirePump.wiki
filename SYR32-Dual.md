@@ -40,14 +40,14 @@ over the H20 gears, which might otherwise catch and trap hair, clothing or finge
 * [GH17 pinion gear](https://github.com/firepick/FireGear/blob/master/H20/STL/GH17.stl)
 * [GHI32 internal herringbone load gear](https://github.com/firepick/FireGear/blob/master/H20/STL/GHI32M8.stl)
 * [SYR32P syringe plunger clamp half] (https://github.com/firepick/FirePump/blob/master/STL/SYR32P.stl) (2)
-* [SYR32B](https://github.com/firepick/FirePump/blob/master/STL/SYR32B.stl)
-* [SYR32T](https://github.com/firepick/FirePump/blob/master/STL/SYR32T.stl)
+* [SYR32B syringe body clamp](https://github.com/firepick/FirePump/blob/master/STL/SYR32B.stl)
+* [SYR32T syringe tip holder](https://github.com/firepick/FirePump/blob/master/STL/SYR32T.stl)
 
 ### Lubrication
-Lubrication affects pump performance noticeable:
+Lubrication affects pump performance:
 
 * **M8 Screw** apply grease
-* **Syringe** since syringes are typically single-use disposable, they will degrade rapidly and become unusably sticky
+* **Syringe** since syringes are typically single-use disposable, they will degrade rapidly and become unusably sticky even when lubricated
 * **Gears** the gears run fine without lubrication
 
 ### Control and Power
