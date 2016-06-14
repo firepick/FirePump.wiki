@@ -23,10 +23,13 @@ over the H20 gears, which might otherwise catch and trap hair, clothing or finge
 ### Requires
 
 * 20x60x400mm extrusion with 6mm slots 
+* 8x22x7mm 608 skate bearings (2)
+* Teflon tape (as used for plumbing) for snug M8 fit within dual bearings
 * NEMA17 dual-shaft stepper motor 1.5A (1)
 * M8x140mm fully threaded bolt (1)
 * M8 square nut (1)
-* M8 nut (2)
+* M8 nut to lock M8 bolt into bearings--snug but not tight (2)
+* M8 washer between GHI32M8 and 608 bearing
 * M5x10mm screw (6)
 * M5x12mm screw (2)
 * M5x16mm screw (2)
