@@ -4,7 +4,7 @@
 * [Video: Overview](https://youtu.be/kuCvYYarRLI)
 * [Video: Teflon tape wrapped M8 bolt smooths motion](https://youtu.be/XLEW1CirYFk)
 
-<a href="https://raw.githubusercontent.com/wiki/firepick/FirePump/images/SYR32.png"><img 
+<a href="https://youtu.be/kuCvYYarRLI"><img 
     src="https://raw.githubusercontent.com/wiki/firepick/FirePump/images/SYR32.png" height=200px></a>
 
 ### Function
