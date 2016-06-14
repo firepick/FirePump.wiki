@@ -1,8 +1,8 @@
 ### Dual 32mm OD Disposable Syringe Pump (2x60ml) 
 
 
-[Video: Overview](https://youtu.be/kuCvYYarRLI)
-[Video: Teflon tape wrapped M8 bolt smooths motion](https://youtu.be/XLEW1CirYFk)
+* [Video: Overview](https://youtu.be/kuCvYYarRLI)
+* [Video: Teflon tape wrapped M8 bolt smooths motion](https://youtu.be/XLEW1CirYFk)
 
 ### Function
 A [double shaft Nema 17 stepper](http://www.robotdigg.com/product/207/Double+shaft+nema17+stepper+motor)
