@@ -4,6 +4,9 @@
 * [Video: Overview](https://youtu.be/kuCvYYarRLI)
 * [Video: Teflon tape wrapped M8 bolt smooths motion](https://youtu.be/XLEW1CirYFk)
 
+<a href="https://raw.githubusercontent.com/wiki/firepick/FirePump/images/SYR32.png"><img 
+    src="https://raw.githubusercontent.com/wiki/firepick/FirePump/images/SYR32.png" height=200px></a>
+
 ### Function
 A [double shaft Nema 17 stepper](http://www.robotdigg.com/product/207/Double+shaft+nema17+stepper+motor)
 with a [FLYN17-5 flywheel](https://github.com/firepick/FirePump/blob/master/STL/FLYN17-5.stl)
