@@ -26,7 +26,7 @@ shown in the table below, simply measure the 10ml gradation distance and
 calculate the steps/mL as follows:
 
  | Syringe | 10ml distance | Step/mL |
- | +-+ | +-+ |
+ | +-+ | +-+ | +-+ | |
  | EasyGlide 10ml | 57mm | 1140 |
 
 * `StepsPer_mL` = 200 * `10mL_GradationDistance` / 10
