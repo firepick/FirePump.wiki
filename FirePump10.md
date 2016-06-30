@@ -25,7 +25,7 @@ Dispensed volume is dependent on syringe dimensions. If your syringe is not
 shown in the table below, simply measure the 10ml gradation distance and
 calculate the steps/mL as follows:
 
-| Syringe  | 10ml distance | Step/mL 
+| Syringe  | 10ml distance | Steps/mL 
 | :---   | :---: | :---:
 | EasyGlide 10ml   | 57mm  | 1140 
 
