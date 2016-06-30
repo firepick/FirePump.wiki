@@ -3,6 +3,9 @@
 of liquids with low or high viscosity. The pump accepts standard 10ml syringes (e.g., EasyGlide 10ml),
 which can be changed easily with a combination of M2.5 and M3 hex wrenches. 
 
+<a href="https://youtu.be/kuCvYYarRLI"><img 
+    src="https://raw.githubusercontent.com/wiki/firepick/FirePump/images/FirePump10.jpg" height=200px></a>
+
 ### Function
 The pump is driven
 by a NEMA14 200steps/revolution stepper motor that engages a 3D-printed herringbone gear train to
