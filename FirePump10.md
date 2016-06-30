@@ -22,7 +22,7 @@ Dispensed volume is dependent on syringe dimensions. If your syringe is not
 shown in the table below, simply measure the 10ml gradation distance and
 calculate the steps/mL as follows:
 
-* `StepsPer_mL` = 200 * `GradatationDistance` / 10
+* `StepsPer_mL` = 200 * `10mL_GradationDistance` / 10
 
 | Syringe | 10ml distance | Step/mL
 | +-+ | +-+
@@ -30,6 +30,9 @@ calculate the steps/mL as follows:
 
 For example, with an EasyGlide 10ml syringe and 8 microsteps/step, we need
 9.12 microsteps to dispense 1 microliter. 
+
+NOTE: The above equation is based on the 1mm pitch of M6 coarse bolts. If you
+use a different pitch, use the appropriate equation.
 
 ### Dispensing Viscous Liquids 
 Viscous liquids do not respond instantly to syringe plunger advance. For viscous liquids,
