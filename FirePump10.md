@@ -25,11 +25,11 @@ Dispensed volume is dependent on syringe dimensions. If your syringe is not
 shown in the table below, simply measure the 10ml gradation distance and
 calculate the steps/mL as follows:
 
-* `StepsPer_mL` = 200 * `10mL_GradationDistance` / 10
-
  | Syringe | 10ml distance | Step/mL |
  | +-+ | +-+ |
  | EasyGlide 10ml | 57mm | 1140 |
+
+* `StepsPer_mL` = 200 * `10mL_GradationDistance` / 10
 
 For example, with an EasyGlide 10ml syringe and 8 microsteps/step, we need
 9.12 microsteps to dispense 1 microliter. 
