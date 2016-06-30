@@ -6,6 +6,8 @@ which can be changed easily with a combination of M2.5 and M3 hex wrenches.
 <a href="https://youtu.be/kuCvYYarRLI"><img 
     src="https://raw.githubusercontent.com/wiki/firepick/FirePump/images/FirePump10.jpg" height=200px></a>
 
+[See video](https://youtu.be/O5UnqZPKQ5c)
+
 ### Function
 The pump is driven
 by a NEMA14 200steps/revolution stepper motor that engages a 3D-printed herringbone gear train to
