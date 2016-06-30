@@ -1,5 +1,5 @@
 ### 10ml Syringe Pump
-**FirePump10&trade;** is a cost effective 10ml syringe pump that can dispense 1 microliter amounts
+**FirePump10&trade;** is a cost effective 10ml syringe pump that can dispense microliter amounts
 of liquids with low or high viscosity. The pump accepts standard 10ml syringes (e.g., EasyGlide 10ml),
 which can be changed easily with a combination of M2.5 and M3 hex wrenches. 
 
@@ -9,11 +9,14 @@ by a NEMA14 200steps/revolution stepper motor that engages a 3D-printed herringb
 turn a pair of M6 bolts that act as synchronized lead screws to provide symmetric force for 
 pushing and pulling the syringe plunger. The pump frame is simply a length of standard 20x40mm
 aluminum extrusion (e.g., Misumi) that affords many customization options and also lends itself
-to pump integration with a dispensing robot. 
+to integration with a dispensing robot. 
 
-The stepper can be driven with a standard RepRap setup. For example, RAMPS 1.4, DRV8824 at 8microsteps,
-motor supply 12V, Arduino Mega2560 works fine. 
+The syringe pump stepper can be driven with a standard RepRap setup. For example, RAMPS 1.4, DRV8824 at 8microsteps,
+motor supply 12V, Arduino Mega2560 works fine. Smoothie, TinyG and other stepper drivers should also work fine.
 
+Pump testing is conducted with [FireStep](https://github.com/firepick1/FireStep) software 
+but similar results can be obtained with other software. As of this writing there is no application software
+for the syringe pump, but that is planned as an extension to [firenodejs](https://github.com/firepick1/firenodejs).
 
 An optional optical minimum limit switch can be added for homing.
 
