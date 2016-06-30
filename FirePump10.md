@@ -73,6 +73,8 @@ Each dispensed liquid will require different parameters:
 Additionally, note that some parameters such as push position may need to be adjusted slightly according to how full the
 syringe is. Full syringes may require more pressure to initiate flow.
 
-### Required
+### Parts
 TBD
 
+### Assembly
+TBD
