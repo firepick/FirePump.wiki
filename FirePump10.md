@@ -29,7 +29,7 @@ calculate the steps/mL as follows:
 | :---   | :---: | :---:
 | EasyGlide 10ml   | 57mm  | 1140 
 
-* `StepsPer_mL` = 200 * `10mL_GradationDistance` / 10
+* `Steps/mL` = 200 * `10mL_GradationDistance` / 10
 
 For example, with an EasyGlide 10ml syringe and 8 microsteps/step, we need
 9.12 microsteps to dispense 1 microliter. 
